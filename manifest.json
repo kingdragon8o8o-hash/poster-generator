@@ -1,0 +1,14 @@
+{
+  "name": "今日达人直播需求点海报生成器",
+  "short_name": "海报生成器",
+  "description": "整理直播需求点，一键生成精美海报",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#13141a",
+  "theme_color": "#6c7cff",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "categories": ["productivity", "utilities"]
+}
